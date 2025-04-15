@@ -1,4 +1,4 @@
 **Team Members**
-Jasmin Winter
-Claudio Schwaiger
+Jasmin Winter <\br>
+Claudio Schwaiger </br>
 Gilles Müller
